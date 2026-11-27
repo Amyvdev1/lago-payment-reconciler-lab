@@ -1,0 +1,34 @@
+{
+  "6903_as_reported": {
+    "invoices": 1000,
+    "injected_500_after_capture_rate": 0.05,
+    "double_charged_invoices": 54,
+    "extra_charges_cents": 284200,
+    "paid_but_marked_failed": 0,
+    "ok": 946
+  },
+  "6903_guarded": {
+    "invoices": 1000,
+    "injected_500_after_capture_rate": 0.05,
+    "double_charged_invoices": 0,
+    "extra_charges_cents": 0,
+    "paid_but_marked_failed": 0,
+    "ok": 1000
+  },
+  "repair_plan": {
+    "items": 54,
+    "applies": 3,
+    "actions_executed": 54,
+    "digest": "68e30b2ff59b15c5d710ef92bbecfdfc71ad8b154015f3a4ccd1c87767ab5341"
+  },
+  "7164_as_reported": {
+    "subscriptions": 500,
+    "terminating_during_run": 25,
+    "duplicate_period_invoices": 25
+  },
+  "7164_guarded": {
+    "subscriptions": 500,
+    "terminating_during_run": 25,
+    "duplicate_period_invoices": 0
+  }
+}

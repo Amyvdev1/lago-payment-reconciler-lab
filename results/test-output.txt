@@ -1,0 +1,15 @@
+test_expired_approval_refused (test_approval.ApprovalNegativeTests.test_expired_approval_refused) ... ok
+test_plan_dedupes_items (test_approval.ApprovalNegativeTests.test_plan_dedupes_items) ... ok
+test_reapply_is_noop (test_approval.ApprovalNegativeTests.test_reapply_is_noop) ... ok
+test_self_approval_refused (test_approval.ApprovalNegativeTests.test_self_approval_refused) ... ok
+test_tampered_plan_refused (test_approval.ApprovalNegativeTests.test_tampered_plan_refused) ... ok
+test_500_after_capture_double_charges_as_reported (test_lab.Lago6903.test_500_after_capture_double_charges_as_reported) ... ok
+test_guarded_charges_once_and_marks_paid (test_lab.Lago6903.test_guarded_charges_once_and_marks_paid) ... ok
+test_negative_clean_payment_not_flagged (test_lab.Lago6903.test_negative_clean_payment_not_flagged) ... ok
+test_negative_never_charged_is_unpaid_not_double (test_lab.Lago6903.test_negative_never_charged_is_unpaid_not_double) ... ok
+test_race_yields_duplicate_and_guard_prevents (test_lab.Lago7164.test_race_yields_duplicate_and_guard_prevents) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+
+OK
